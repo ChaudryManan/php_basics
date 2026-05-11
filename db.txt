@@ -1,0 +1,2 @@
+{"username":"Abdul Manan","password":"king","email":"manankhn81@gmail.com"}
+{"username":"Abdul Rehman","password":"king","email":"abdulmananchaudry912@gmail.com"}
